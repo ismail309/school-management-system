@@ -1,0 +1,62 @@
+[
+    {
+        "student_id": 3,
+        "name": "Daneen Ismail",
+        "father_name": "Ismail Rana",
+        "age": 3.0,
+        "gender": "Female",
+        "email": "daneen@live.com",
+        "phone_number": "03027758460",
+        "student_class": "NUR",
+        "admission_date": "02-05-2001",
+        "status": true
+    },
+    {
+        "student_id": 4,
+        "name": "Muhammad Adnan",
+        "father_name": "Sardar Ahmad",
+        "age": 25.0,
+        "gender": "Male",
+        "email": "adnan@yahoo.com",
+        "phone_number": "03067877210",
+        "student_class": "BSC",
+        "admission_date": "01-01-2021",
+        "status": true
+    },
+    {
+        "student_id": 1,
+        "name": "Mahnoor Ismail",
+        "father_name": "Muhammad Ismail",
+        "age": 4.0,
+        "gender": "Female",
+        "email": "mahnoor@gmail.com",
+        "phone_number": "03332586540",
+        "student_class": "NUR",
+        "admission_date": "02-05-2026",
+        "status": true
+    },
+    {
+        "student_id": 2,
+        "name": "Muhammad Ismail",
+        "father_name": "Sardar Ahmed",
+        "age": 35.0,
+        "gender": "Male",
+        "email": "ismail309@yahoo.com",
+        "phone_number": "03022586500",
+        "student_class": "MSCS",
+        "admission_date": "02-05-2013",
+        "status": true
+    },
+    {
+        "student_id": 5,
+        "name": "Amani Majeed",
+        "father_name": "Muhammad Majeed",
+        "age": 28.0,
+        "gender": "Female",
+        "email": "amani@gmail.com",
+        "phone_number": "03125685689",
+        "student_class": "BBA",
+        "admission_date": "02-05-2011",
+        "status": true
+    }
+]
