@@ -21,7 +21,7 @@ env/
 
 # OS files
 .DS_Store
-Thumbs.db
+Thumbs.db 
 
 # Build artifacts
 build/
@@ -29,6 +29,6 @@ dist/
 *.egg-info/
 
 # Test cache
-.pytest_cache/
+.pytest_cache/     
 .coverage
 htmlcov/

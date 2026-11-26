@@ -58,5 +58,17 @@
         "student_class": "BBA",
         "admission_date": "02-05-2011",
         "status": true
+    },
+    {
+        "student_id": 6,
+        "name": "Hakeem Amjad Ali Ajera",
+        "father_name": "Bagh Ali Ajera",
+        "age": 32.0,
+        "gender": "Male",
+        "email": "amjad@hotmail.com",
+        "phone_number": "03025568412",
+        "student_class": "MBBS",
+        "admission_date": "02-10-2020",
+        "status": true
     }
 ]
