@@ -1,0 +1,26 @@
+[
+    {
+        "teacher_id": 1,
+        "name": "Liquat Ali",
+        "father_name": "Sadquat Ali",
+        "age": 54.0,
+        "gender": "Male",
+        "email": "liquatali@gmail.com",
+        "phone_number": "03325055302",
+        "joining_date": "01-01-1991",
+        "salary": 105000,
+        "status": true
+    },
+    {
+        "teacher_id": 2,
+        "name": "Abdul Rauf",
+        "father_name": "Muhammad Deen",
+        "age": 45.0,
+        "gender": "Male",
+        "email": "raufeng@gmail.com",
+        "phone_number": "03014578530",
+        "joining_date": "01-12-2005",
+        "salary": 200000,
+        "status": false
+    }
+]

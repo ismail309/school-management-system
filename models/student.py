@@ -1,4 +1,7 @@
-class Student:
+from models.person import Person
+
+
+class Student(Person):
 
     def __init__(
         self,
@@ -13,15 +16,17 @@ class Student:
         admission_date: str,
         status: bool = True,
     ):
-        self.__student_id: int = student_id
+        super().__init__(
+            name,
+            father_name,
+            age,
+            gender,
+            email,
+            phone_number,
+        )
+        self.__student_id = student_id
 
         # Use setters so validation happens here
-        self.name = name
-        self.father_name = father_name
-        self.age = age
-        self.gender = gender
-        self.email = email
-        self.phone_number = phone_number
         self.student_class = student_class
         self.admission_date = admission_date
         self.status = status
@@ -29,12 +34,12 @@ class Student:
     def __str__(self) -> str:
         return (
             f"Student ID: {self.__student_id}\n"
-            f"Name: {self.__name}\n"
-            f"Father Name: {self.__father_name}\n"
-            f"Age: {self.__age}\n"
-            f"Gender: {self.__gender}\n"
-            f"Email: {self.__email}\n"
-            f"Phone: {self.__phone_number}\n"
+            f"Name: {self.name}\n"
+            f"Father Name: {self.father_name}\n"
+            f"Age: {self.age}\n"
+            f"Gender: {self.gender}\n"
+            f"Email: {self.email}\n"
+            f"Phone: {self.phone_number}\n"
             f"Student Class: {self.__student_class}\n"
             f"Admission Date: {self.__admission_date}\n"
             f"Status: {'Active' if self.__status else 'Inactive'}"
@@ -43,12 +48,12 @@ class Student:
     def to_dict(self) -> dict:
         return {
             "student_id": self.__student_id,
-            "name": self.__name,
-            "father_name": self.__father_name,
-            "age": self.__age,
-            "gender": self.__gender,
-            "email": self.__email,
-            "phone_number": self.__phone_number,
+            "name": self.name,
+            "father_name": self.father_name,
+            "age": self.age,
+            "gender": self.gender,
+            "email": self.email,
+            "phone_number": self.phone_number,
             "student_class": self.__student_class,
             "admission_date": self.__admission_date,
             "status": self.__status,
@@ -76,93 +81,6 @@ class Student:
     @property
     def student_id(self) -> int:
         return self.__student_id
-
-    # -------------------------
-    # Name
-    # -------------------------
-    @property
-    def name(self) -> str:
-        return self.__name
-
-    @name.setter
-    def name(self, value: str):
-        if not value.strip():
-            raise ValueError("Name cannot be empty")
-
-        self.__name = value
-
-    # -------------------------
-    # Father Name
-    # -------------------------
-    @property
-    def father_name(self) -> str:
-        return self.__father_name
-
-    @father_name.setter
-    def father_name(self, value: str):
-        if not value.strip():
-            raise ValueError("Father name cannot be empty")
-
-        self.__father_name = value
-
-    # -------------------------
-    # Age
-    # -------------------------
-    @property
-    def age(self) -> int:
-        return self.__age
-
-    @age.setter
-    def age(self, value: int):
-        if value <= 0:
-            raise ValueError("Age must be greater than zero")
-
-        self.__age = value
-
-    # -------------------------
-    # Gender
-    # -------------------------
-    @property
-    def gender(self) -> str:
-        return self.__gender
-
-    @gender.setter
-    def gender(self, value: str):
-
-        if value.lower() not in ("male", "female"):
-            raise ValueError("Gender must be male or female")
-
-        self.__gender = value.capitalize()
-
-    # -------------------------
-    # Email
-    # -------------------------
-    @property
-    def email(self) -> str:
-        return self.__email
-
-    @email.setter
-    def email(self, value: str):
-
-        if "@" not in value:
-            raise ValueError("Invalid email address")
-
-        self.__email = value
-
-    # -------------------------
-    # Phone Number
-    # -------------------------
-    @property
-    def phone_number(self) -> str:
-        return self.__phone_number
-
-    @phone_number.setter
-    def phone_number(self, value: str):
-
-        if len(value) < 10:
-            raise ValueError("Invalid phone number")
-
-        self.__phone_number = value
 
     # -------------------------
     # Student Class
